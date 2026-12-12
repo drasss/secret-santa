@@ -24,7 +24,8 @@ while bol:
     bol=bool(np.max(array==np.arange(len(array))))
 
 result=pd.DataFrame(np.array([[extract[i] for i in array]]).T,columns=["Reçois le cadeau"],index=extract)
-out.write(result)
+affichage=out.expander("Resultats")
+affichage.write(result)
 
 
 
