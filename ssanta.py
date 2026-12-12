@@ -37,7 +37,7 @@ def convert_df(df):
 csv = convert_df(result)
 with st.spinner():
     out.download_button(
-    "Press to Download",
+    "Télécharger le résultat",
     csv,
     "file.txt",
     "text/csv",
